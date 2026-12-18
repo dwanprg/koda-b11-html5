@@ -14,11 +14,10 @@ body {
 .container {
   position: relative;
   width: 100%;
-  min-height: 1240px;
+  height: 1300px;
   margin: 0 auto;
   background-color: white;
   border-radius: 16px;
-  margin: 0 auto;
 }
 
 /* navbar */
@@ -128,10 +127,37 @@ body {
   background-color: grey;
 }
 
+.img-arrows {
+  position: absolute;
+  bottom: 28px;
+  left: 50px;
+}
+
+.arrow-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  font-size: 14px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.arrow-btn.outline {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+.arrow-btn.solid {
+  background: white;
+  color: black;
+  border: none;
+}
+
 /* section-values */
 .values {
   position: relative;
-  width: 95%;
+  width: 950px;
   margin: 56px auto 0 auto;
   text-align: center;
 }
@@ -149,13 +175,14 @@ body {
 
 .values-box {
   position: relative;
+  width: 100%;
   height: 150px;
 }
 
 .values-item {
   position: absolute;
   top: 0;
-  width: 290px;
+  width: 215px;
   text-align: center;
 }
 
@@ -164,23 +191,185 @@ body {
 }
 
 .v2 {
-  left: 290px;
+  left: 237px;
 }
 
 .v3 {
-  left: 580px;
+  left: 474px;
 }
 
 .v4 {
-  left: 870px;
+  left: 713px;
 }
 
-.value-item h3 {
+.icon-circle {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 14px auto;
+  background-color: whitesmoke;
+  border-radius: 50%;
+  font-size: 20px;
+  padding: 8px;
+}
+
+.values-item h3 {
   font-size: 14px;
   margin-bottom: 6px;
 }
 
-.value-item p {
+.values-item p {
   font-size: 12px;
   color: grey;
+}
+
+/* section-tours */
+.tours {
+  position: relative;
+  width: 950px;
+  margin: 36px auto 50px auto;
+}
+
+.tours h2 {
+  font-size: 30px;
+  margin-bottom: 24px;
+}
+
+.tours-list {
+  position: relative;
+  height: 290px;
+}
+
+.tour-card {
+  position: absolute;
+  top: 0;
+  width: 215px;
+  height: 280px;
+  background-color: white;
+  border: 1px solid grey;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.c1 {
+  left: 0;
+}
+
+.c2 {
+  left: 237px;
+}
+
+.c3 {
+  left: 474px;
+}
+
+.c4 {
+  left: 713px;
+}
+
+.tour-img {
+  position: relative;
+  width: 100%;
+  height: 195px;
+}
+
+.img1 {
+  background-image: url(../images/img2.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.img2 {
+  background-image: url(../images/img3.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.img3 {
+  background-image: url(../images/img4.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.img4 {
+  background-image: url(../images/img5.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.rating {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: white;
+  color: black;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 50px;
+}
+
+.tour-info {
+  position: relative;
+  padding: 12px 14px;
+}
+
+.tour-info h3 {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.tour-info p {
+  font-size: 12px;
+  color: grey;
+}
+
+.btn-see-all {
+  position: absolute;
+  left: 50%;
+  width: 130px;
+  margin-top: 20px;
+  text-align: center;
+  padding: 10px 0;
+  border: 1px solid grey;
+  border-radius: 50px;
+  text-decoration: none;
+  color: black;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.btn-see-all:hover {
+  background-color: grey;
+}
+
+.wa-badge {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: green;
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.card-arrow {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  width: 28px;
+  height: 28px;
+  text-align: center;
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 50%;
+  font-size: 12px;
+  padding-top: 6px;
+}
+
+.wa-badge:hover {
+  background-color: lightgreen;
 }
