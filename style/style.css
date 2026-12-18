@@ -347,12 +347,8 @@ body {
   bottom: 20px;
   right: 20px;
   background-color: green;
-  color: white;
-  text-decoration: none;
   padding: 12px 20px;
   border-radius: 50px;
-  font-weight: bold;
-  font-size: 14px;
 }
 
 .card-arrow {
@@ -368,6 +364,10 @@ body {
   border-radius: 50%;
   font-size: 12px;
   padding-top: 6px;
+}
+
+.wa-badge img {
+  width: 20px;
 }
 
 .wa-badge:hover {
