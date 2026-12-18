@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
@@ -7,59 +7,116 @@
   <link rel="stylesheet" href="style/style.css">
   <title>Landing Page HTML & CSS</title>
 </head>
-<div class="container">
-  <header class="navbar">
-    <div class="logo"><span>island*</span></div>
-    <nav class="nav">
-      <a href="#">Our Tours</a>
-      <a href="#">About us</a>
-      <a href="#">Booking</a>
-      <a href="#">FAQ</a>
-    </nav>
-    <div class="menu-icon">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-  </header>
-
-  <section class="img">
-    <div class="img-content">
-      <h1>Explore the sights<br>of the Azores</h1>
-      <p>A place where nature and adventure unite</p>
-      <a href="#" class="btn-book">Book now</a>
-    </div>
-  </section>
-
-  <section class="values">
-    <h2>Top values for you</h2>
-    <p>Try variety of benefits when using our services</p>
-    <div class="values-box">
-      <div class="values-item v1">
-        <h3>Airport pickup</h3>
-        <p>we provide escord from the airport to the hotel</p>
-      </div>
-      <div class="values-item v2">
-        <h3>Easy booking</h3>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta, reiciendis?</p>
-      </div>
-      <div class="values-item v3">
-        <h3>Best tour guide</h3>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta, reiciendis?</p>
-      </div>
-      <div class="values-item v4">
-        <h3>Lost of promos</h3>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta, reiciendis?</p>
-      </div>
-    </div>
-  </section>
-
-
-
-</div>
 
 <body>
+  <div class="container">
+    <header class="navbar">
+      <div class="logo"><span>island*</span></div>
+      <nav class="nav">
+        <a href="#">Our Tours</a>
+        <a href="#">About us</a>
+        <a href="#">Booking</a>
+        <a href="#">FAQ</a>
+      </nav>
+      <div class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </header>
 
+    <section class="img">
+      <div class="img-content">
+        <h1>Explore the sights<br>of the Azores</h1>
+        <p>A place where nature and adventure unite</p>
+        <a href="#" class="btn-book">Book now</a>
+      </div>
+      <div class="img-arrows">
+        <button class="arrow-btn outline">&larr;</button>
+        <button class="arrow-btn solid">&rarr;</button>
+      </div>
+    </section>
+
+    <section class="values">
+      <h2>Top values for you</h2>
+      <p class="desc">Try variety of benefits when using our services</p>
+      <div class="values-box">
+        <div class="values-item v1">
+          <div class="icon-circle">&#9992;</div>
+          <h3>Airport pickup</h3>
+          <p>we provide escord from the airport to the hotel</p>
+        </div>
+        <div class="values-item v2">
+          <div class="icon-circle">&#128197;</div>
+          <h3>Easy booking</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta, reiciendis?</p>
+        </div>
+        <div class="values-item v3">
+          <div class="icon-circle">&#128100;</div>
+          <h3>Best tour guide</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta, reiciendis?</p>
+        </div>
+        <div class="values-item v4">
+          <div class="icon-circle">&#127991;</div>
+          <h3>Lost of promos</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dicta, reiciendis?</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="tours">
+      <h2>Choose your tour</h2>
+
+      <div class="tours-list">
+        <div class="tour-card c1">
+          <div class="tour-img img1">
+            <span class="rating">5.0 &#9733;</span>
+          </div>
+          <div class="tour-info">
+            <h3>Alone with nature</h3>
+            <p><strong>$100</strong>/person</p>
+            <a href="#" class="card-arrow">&rarr;</a>
+          </div>
+        </div>
+
+        <div class="tour-card c2">
+          <div class="tour-img img2">
+            <span class="rating">4.9 &#9733;</span>
+          </div>
+          <div class="tour-info">
+            <h3>Jeep ride</h3>
+            <p><strong>$200</strong>/person</p>
+            <a href="#" class="card-arrow">&rarr;</a>
+          </div>
+        </div>
+
+        <div class="tour-card c3">
+          <div class="tour-img img3">
+            <span class="rating">5.0 &#9733;</span>
+          </div>
+          <div class="tour-info">
+            <h3>Hiking tour</h3>
+            <p><strong>$150</strong>/person</p>
+            <a href="#" class="card-arrow">&rarr;</a>
+          </div>
+        </div>
+
+        <div class="tour-card c4">
+          <div class="tour-img img4">
+            <span class="rating">4.8 &#9733;</span>
+          </div>
+          <div class="tour-info">
+            <h3>Corners of the island</h3>
+            <p><strong>$220</strong>/person</p>
+            <a href="#" class="card-arrow">&rarr;</a>
+          </div>
+        </div>
+      </div>
+      <a href="#" class="btn-see-all">See all</a>
+    </section>
+
+    <a href="https://wa.me/6281276967364" target="_blank" class="wa-badge">WhatsApp</a>
+  </div>
 </body>
 
 </html>
