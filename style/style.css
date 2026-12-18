@@ -127,3 +127,60 @@ body {
 .btn-book:hover {
   background-color: grey;
 }
+
+/* section-values */
+.values {
+  position: relative;
+  width: 95%;
+  margin: 56px auto 0 auto;
+  text-align: center;
+}
+
+.values h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.values .desc {
+  font-size: 13px;
+  margin-bottom: 36px;
+  color: grey;
+}
+
+.values-box {
+  position: relative;
+  height: 150px;
+}
+
+.values-item {
+  position: absolute;
+  top: 0;
+  width: 290px;
+  text-align: center;
+}
+
+.v1 {
+  left: 0;
+}
+
+.v2 {
+  left: 290px;
+}
+
+.v3 {
+  left: 580px;
+}
+
+.v4 {
+  left: 870px;
+}
+
+.value-item h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.value-item p {
+  font-size: 12px;
+  color: grey;
+}
